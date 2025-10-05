@@ -1,1 +1,2 @@
-# JS-Assignment-1
+This is my netlifylink 
+https://simple-gradecalculator.netlify.app/
